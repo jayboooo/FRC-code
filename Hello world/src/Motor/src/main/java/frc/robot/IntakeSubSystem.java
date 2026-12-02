@@ -10,13 +10,21 @@ public class IntakeSubSystem extends SubsystemBase {
 // here is the code for the intake subsystem
     TalonFX intakeExtenedMotor = new TalonFX(constants.intakeConstants.intakeExtenedMotor);
     TalonFX intakeRunMotor = new TalonFX(constants.intakeConstants.intakeRunMotor);
+    
+
+   public IntakeSubSystem() {
+      intakeExtenedMotor.getConfigurator().apply(Constants.intakeConstants.talonFXConfigs, 0.050);
+   }
+
+
+    
     public static Encoder extened_encoder = new Encoder(constants.intakeConstants.intakeEncoderChannelA, constants.intakeConstants.intakeEncoderChannelB);
 
     public void extenedIntake(){
 
        intakeExtenedMotor.set(constants.intakeConstants.intakeExtened);
        if (extened_encoder.getDistance() > constants.intakeConstants.intakeMaxOut) {
-        intakeExtenedMotor.set(0);
+        intakeExtenedMotor.setVoltage(constants.intakeLiftVoltes);
 
        }
 
@@ -25,7 +33,7 @@ public class IntakeSubSystem extends SubsystemBase {
     public void retractIntake(){
        intakeExtenedMotor.setVoltage(constants.intakeConstants.intakeRetract);
          if (extened_encoder.getDistance() <constants.intakeConstants.intakeMaxIn) {
-          intakeExtenedMotor.set(0);
+          intakeExtenedMotor.setVoltage(-constants.intakeLiftVoltes);
          }
     }
 

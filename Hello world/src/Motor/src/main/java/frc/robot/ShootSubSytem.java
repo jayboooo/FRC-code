@@ -10,6 +10,10 @@ import edu.wpi.first.wpilibj2.command.SubsystemBase;
 public class ShootSubSytem extends SubsystemBase {
     TalonFX motor = new TalonFX(3);
 
+    public shootSubSystem() {
+      intakeExtenedMotor.getConfigurator().apply(Constants.intakeConstants.talonFXConfigs, 0.050);
+   }
+
 
     public void setSpeed(double speed){
         motor.set(speed);

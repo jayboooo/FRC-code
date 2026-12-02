@@ -1,10 +1,10 @@
 package frc.robot;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj2.command.Command;
-ExtenedIntakeCommandr controller = new XboxController(2);
 
 public class IntakeCommand extends Command {
-  
+  ExtenedIntakeCommandr controller = new XboxController(2);
+
 // here is the code for the intake command
 
         IntakeSubSystem intake = new IntakeSubSystem();
