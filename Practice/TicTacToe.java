@@ -92,30 +92,30 @@ public class TicTacToe {
                 System.out.println("Player X wins");
                 gameEnd = true;
             }
-            else if (board[0][0] == 'x' && board[1][0] == 'x' && board[2][0] == 'x'){
-                System.out.println("Player x wins");
+            else if (board[0][0] == 'X' && board[1][0] == 'X' && board[2][0] == 'X'){
+                System.out.println("Player X wins");
                 gameEnd = true;
             }
-            else if (board[0][1] == 'x' && board[1][1] == 'x' && board[2][1] == 'x'){
-                System.out.println("Player x wins");
+            else if (board[0][1] == 'X' && board[1][1] == 'X' && board[2][1] == 'X'){
+                System.out.println("Player X wins");
                 gameEnd = true;
             }
-            else if (board[0][2] == 'x' && board[1][2] == 'x' && board[2][2] == 'x'){
-                System.out.println("Player x wins");
+            else if (board[0][2] == 'X' && board[1][2] == 'X' && board[2][2] == 'X'){
+                System.out.println("Player X wins");
                 gameEnd = true;
             }
-            else if (board[0][0] == 'x' && board[1][1] == 'x' && board[2][2] == 'x'){
-                System.out.println("Player x wins");
+            else if (board[0][0] == 'X' && board[1][1] == 'X' && board[2][2] == 'X'){
+                System.out.println("Player X wins");
                 gameEnd = true;
             }
-            else if (board[0][2] == 'x' && board[1][1] == 'x' && board[2][0] == 'x'){
-                System.out.println("Player x wins");
+            else if (board[0][2] == 'X' && board[1][1] == 'X' && board[2][0] == 'X'){
+                System.out.println("Player X wins");
                 gameEnd = true;
             }
 
 // player o win check
 
-            if (board[0][0] == 'O' && board[0][1] == 'O' && board[0][2] == 'O'){
+            else if (board[0][0] == 'O' && board[0][1] == 'O' && board[0][2] == 'O'){
                 System.out.println("Player O wins");
                 gameEnd = true;
             }
